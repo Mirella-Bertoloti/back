@@ -18,7 +18,7 @@ public class Caminhao {
         return "Acelerando";
     }
     public String estacionar(){
-        return "Estacionando"
+        return "Estacionando";
     }
 
     @Override
